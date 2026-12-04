@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JeuDeShadi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ead0114e69e5536f9cb72698a9c7520f404b95ab")]
 [assembly: System.Reflection.AssemblyProductAttribute("JeuDeShadi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JeuDeShadi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -458,7 +458,7 @@ namespace JeuDeShadi
             }
 
             //si le pion se trouve sur un des deux extremités haut et bas du plateau, alors le joueur de ce pion est vainqueur de la partie
-            if (yArrivee == 0 || yArrivee == TailleGrille - 1)
+            if ((yArrivee == 0 && plateauDeJeu[xArrivee, yArrivee] == BLANC) || (yArrivee == TailleGrille - 1 && plateauDeJeu[xArrivee, yArrivee] == NOIR))
             {
                 //déclaration d'une victoire avec le pion gagnant
                 DeclarerVictoire(plateauDeJeu[xArrivee, yArrivee]);

@@ -97,3 +97,42 @@ C:\Users\py65lvs\Desktop\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\refint\Jeu
 C:\Users\py65lvs\Desktop\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.pdb
 C:\Users\py65lvs\Desktop\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.genruntimeconfig.cache
 C:\Users\py65lvs\Desktop\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\ref\JeuDeShadi.dll
+C:\Users\py65lvs\Desktop\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.sourcelink.json
+H:\P_PROG\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\mgcb.tool.restore
+H:\P_PROG\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.dll
+H:\P_PROG\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\refint\JeuDeShadi.dll
+H:\P_PROG\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.pdb
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\mgcb.tool.restore
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.dll
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\refint\JeuDeShadi.dll
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.pdb
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\JeuDeShadi.exe
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\JeuDeShadi.deps.json
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\JeuDeShadi.runtimeconfig.json
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\JeuDeShadi.dll
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\JeuDeShadi.pdb
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\MonoGame.Framework.dll
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\NVorbis.dll
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.csproj.AssemblyReference.cache
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.AssemblyInfoInputs.cache
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.AssemblyInfo.cs
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.csproj.CoreCompileInputs.cache
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.sourcelink.json
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.csproj.Up2Date
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.genruntimeconfig.cache
+C:\Users\py65lvs\Desktop\Piste bleue\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\ref\JeuDeShadi.dll
